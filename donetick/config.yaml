@@ -38,6 +38,7 @@ options:
   server_write_timeout: "10s"
   server_rate_period: "60s"
   server_rate_limit: 300
+  mcp_enabled: false
   oauth2_client_id: ""
   oauth2_client_secret: ""
   oauth2_redirect_url: ""
@@ -87,6 +88,9 @@ schema:
   server_write_timeout: "str?"
   server_rate_period: "str?"
   server_rate_limit: "int?"
+
+  # MCP server
+  mcp_enabled: "bool?"
 
   # OAuth2 settings
   oauth2_client_id: "str?"
