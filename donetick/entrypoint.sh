@@ -35,6 +35,9 @@ export DT_SERVER_WRITE_TIMEOUT=$(bashio::config 'server_write_timeout')
 export DT_SERVER_RATE_PERIOD=$(bashio::config 'server_rate_period')
 export DT_SERVER_RATE_LIMIT=$(bashio::config 'server_rate_limit')
 
+# MCP settings
+export DT_MCP_ENABLED=$(bashio::config 'mcp_enabled')
+
 # Scheduler settings
 export DT_SCHEDULER_JOBS_DUE_JOB=$(bashio::config 'scheduler_jobs_due_job')
 export DT_SCHEDULER_JOBS_OVERDUE_JOB=$(bashio::config 'scheduler_jobs_overdue_job')
